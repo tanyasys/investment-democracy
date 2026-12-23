@@ -5,7 +5,7 @@
 > **版权共有**  
 > 引用本书时，请注明作者 Tanya 和书名《投资归谁：民主经济计划的授权难题》。
 
-[下载全书 Word 文档（201 页）](https://github.com/tanyasys/investment-democracy/raw/refs/heads/main/%E6%8A%95%E8%B5%84%E5%BD%92%E8%B0%81%E2%80%94%E2%80%94%E6%B0%91%E4%B8%BB%E7%BB%8F%E6%B5%8E%E8%AE%A1%E5%88%92%E7%9A%84%E6%8E%88%E6%9D%83%E9%9A%BE%E9%A2%98_Tanya.docx)
+**[在线阅读 PDF（201 页）](./投资归谁——民主经济计划的授权难题_Tanya.pdf)**　[下载 PDF](https://github.com/tanyasys/investment-democracy/raw/refs/heads/main/%E6%8A%95%E8%B5%84%E5%BD%92%E8%B0%81%E2%80%94%E2%80%94%E6%B0%91%E4%B8%BB%E7%BB%8F%E6%B5%8E%E8%AE%A1%E5%88%92%E7%9A%84%E6%8E%88%E6%9D%83%E9%9A%BE%E9%A2%98_Tanya.pdf)　[下载 Word 文档](https://github.com/tanyasys/investment-democracy/raw/refs/heads/main/%E6%8A%95%E8%B5%84%E5%BD%92%E8%B0%81%E2%80%94%E2%80%94%E6%B0%91%E4%B8%BB%E7%BB%8F%E6%B5%8E%E8%AE%A1%E5%88%92%E7%9A%84%E6%8E%88%E6%9D%83%E9%9A%BE%E9%A2%98_Tanya.docx)
 
 公共投资由谁决定？当劳动者对项目的优先次序意见不一，而电力、钢材和工时又有限时，怎样把个人选择汇成一份可以执行的投资计划？
 
